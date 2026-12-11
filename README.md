@@ -141,3 +141,9 @@
        width="100%"
        alt="Manual Hosting Migration - Shared Hosting to VPS">
 </p>
+
+<p align="center">
+  <img src="./ai-geo-future-of-seo.svg"
+       width="100%"
+       alt="My Approach to AI, GEO and the Future of SEO">
+</p>
