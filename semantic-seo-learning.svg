@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="800" viewBox="0 0 680 400" font-family="Arial, Helvetica, sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#142438"/></linearGradient></defs>
+  <rect width="680" height="400" rx="12" fill="url(#bg)"/>
+  <text x="28" y="30" font-size="10" letter-spacing="3" font-weight="bold" fill="#2dd4bf">BEHIND THE STRATEGY / MY LEARNING JOURNEY</text>
+  <text x="28" y="70" font-size="27" font-weight="bold" fill="#f8fafc">Entities? Attributes? Topical Maps?</text>
+  <text x="28" y="94" font-size="14" fill="#94a3b8">Wondering where I learned all of this?</text>
+  <rect x="28" y="115" width="624" height="104" rx="9" fill="#172333" stroke="#334155"/>
+  <g transform="translate(46 134)" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-linejoin="round"><path d="M0 13 L24 2 L48 13 L24 24 Z M9 18 V32 Q24 43 39 32 V18 M48 13 V30"/><circle cx="48" cy="32" r="2" fill="#2dd4bf"/></g>
+  <text x="110" y="139" font-size="10" letter-spacing="1.4" fill="#94a3b8">LEARNING FROM SEO EXPERTS</text>
+  <text x="110" y="165" font-size="21" font-weight="bold" fill="#f8fafc">Koray Tuğberk Gübür</text>
+  <text x="110" y="186" font-size="13" fill="#cbd5e1">Topical Authority &amp; Semantic SEO Course</text>
+  <text x="110" y="202" font-size="11" fill="#94a3b8">One of the courses that shaped my approach.</text>
+  <rect x="555" y="133" width="78" height="30" rx="15" fill="#12352f" stroke="#2dd4bf"/><text x="594" y="153" font-size="15" font-weight="bold" text-anchor="middle" fill="#2dd4bf">2024</text>
+  <text x="28" y="244" font-size="12" font-weight="bold" letter-spacing="1.5" fill="#94a3b8">THREE PASSES. ONE BREAKTHROUGH.</text>
+  <path d="M120 280 H560" stroke="#475569" stroke-width="2" stroke-dasharray="5 5"/>
+  <g><circle cx="120" cy="280" r="19" fill="#30251f" stroke="#fb923c" stroke-width="1.5"/><text x="120" y="285" font-size="14" font-weight="bold" text-anchor="middle" fill="#fb923c">01</text><text x="120" y="316" text-anchor="middle" font-size="13" font-weight="bold" fill="#f8fafc">First pass</text><text x="120" y="333" text-anchor="middle" font-size="11" fill="#94a3b8">Challenging concepts</text></g>
+  <g><circle cx="340" cy="280" r="19" fill="#172b40" stroke="#38bdf8" stroke-width="1.5"/><text x="340" y="285" font-size="14" font-weight="bold" text-anchor="middle" fill="#38bdf8">02</text><text x="340" y="316" text-anchor="middle" font-size="13" font-weight="bold" fill="#f8fafc">Second pass</text><text x="340" y="333" text-anchor="middle" font-size="11" fill="#94a3b8">Kept learning</text></g>
+  <g><circle cx="560" cy="280" r="19" fill="#12352f" stroke="#2dd4bf" stroke-width="1.5"/><path d="M552 280 l5 5 l10 -11" fill="none" stroke="#2dd4bf" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="560" y="316" text-anchor="middle" font-size="13" font-weight="bold" fill="#f8fafc">Third pass</text><text x="560" y="333" text-anchor="middle" font-size="11" fill="#2dd4bf">Finally, it clicked.</text></g>
+  <path d="M28 349 H652" stroke="#334155"/>
+  <text x="340" y="377" text-anchor="middle" font-size="16" font-weight="bold" fill="#2dd4bf">LEARN. REVISIT. UNDERSTAND. APPLY.</text>
+</svg>
