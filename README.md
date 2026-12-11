@@ -147,3 +147,9 @@
        width="100%"
        alt="My Approach to AI, GEO and the Future of SEO">
 </p>
+
+<p align="center">
+  <img src="./seo-project-management-roadmap.svg"
+       width="100%"
+       alt="My SEO Project Management Roadmap">
+</p>
