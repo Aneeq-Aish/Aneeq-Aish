@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="860" viewBox="0 0 680 430" font-family="Arial, Helvetica, sans-serif">
+  <title>Learning Never Stops — My Daily SEO Learning Routine</title>
+  <desc>I dedicate one to two hours every day to continuous learning through Search Engine Journal, Search Engine Land, Ahrefs, Google Search Quality Rater Guidelines, and established SEO social media channels.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#142438"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#12352f"/><stop offset="1" stop-color="#172b40"/></linearGradient>
+  </defs>
+  <rect width="680" height="430" rx="12" fill="url(#bg)"/>
+  <g stroke="#94a3b8" stroke-opacity=".045"><path d="M0 100 H680 M0 200 H680 M0 300 H680 M0 400 H680 M100 0 V430 M200 0 V430 M300 0 V430 M400 0 V430 M500 0 V430 M600 0 V430"/></g>
+  <text x="28" y="30" font-size="10" font-weight="bold" letter-spacing="2.5" fill="#2dd4bf">MY PROFESSIONAL MINDSET</text>
+  <text x="28" y="70" font-size="32" font-weight="bold" fill="#f8fafc">Learning never stops.</text>
+  <text x="28" y="94" font-size="13" fill="#a5b4c7">SEO keeps evolving. So do I.</text>
+  <g transform="translate(600 37)" fill="none" stroke="#2dd4bf" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M0 4 Q13 0 23 8 Q33 0 46 4 V33 Q33 29 23 37 Q13 29 0 33 Z M23 8 V37 M6 12 Q13 10 18 15 M28 15 Q35 10 40 12 M6 20 Q13 18 18 23 M28 23 Q35 18 40 20"/></g>
+  <path d="M28 111 H652" stroke="#334155"/>
+  <rect x="28" y="126" width="624" height="86" rx="9" fill="url(#panel)" stroke="#2dd4bf" stroke-opacity=".55"/>
+  <g transform="translate(47 145)" stroke="#2dd4bf" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="23" cy="23" r="21"/><path d="M23 9 V23 L33 29"/></g>
+  <text x="106" y="174" font-size="36" font-weight="bold" fill="#2dd4bf">1–2</text>
+  <text x="181" y="174" font-size="17" font-weight="bold" fill="#f8fafc">HOURS DAILY</text>
+  <path d="M340 143 V195" stroke="#47716f"/>
+  <text x="361" y="161" font-size="10" letter-spacing="1.4" fill="#a5b4c7">A DAILY COMMITMENT</text>
+  <text x="361" y="184" font-size="16" font-weight="bold" fill="#f8fafc">Dedicated learning time</text>
+  <text x="28" y="241" font-size="16" font-weight="bold" fill="#f8fafc">Where I keep learning</text>
+  <g fill="#172333" stroke="#334155"><rect x="28" y="256" width="304" height="43" rx="7"/><rect x="348" y="256" width="304" height="43" rx="7"/><rect x="28" y="309" width="304" height="43" rx="7"/><rect x="348" y="309" width="304" height="43" rx="7"/><rect x="28" y="362" width="624" height="40" rx="7"/></g>
+  <g transform="translate(42 267)" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linejoin="round"><rect width="19" height="21" rx="2"/><path d="M4 5 H15 M4 10 H15 M4 15 H11"/></g>
+  <text x="75" y="283" font-size="14" font-weight="bold" fill="#f8fafc">Search Engine Journal</text>
+  <g transform="translate(362 267)" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linejoin="round"><rect width="19" height="21" rx="2"/><path d="M4 5 H15 M4 10 H15 M4 15 H11"/></g>
+  <text x="395" y="283" font-size="14" font-weight="bold" fill="#f8fafc">Search Engine Land</text>
+  <g transform="translate(42 320)" fill="none" stroke="#fb923c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M0 20 H22 M3 16 L9 10 L14 13 L21 2 M14 2 H21 V9"/></g>
+  <text x="75" y="336" font-size="14" font-weight="bold" fill="#f8fafc">Ahrefs</text>
+  <g transform="translate(362 320)" fill="none" stroke="#2dd4bf" stroke-width="1.5" stroke-linejoin="round"><path d="M2 1 H14 L20 7 V22 H2 Z M14 1 V7 H20 M6 13 L9 16 L16 10"/></g>
+  <text x="395" y="327" font-size="12.5" font-weight="bold" fill="#f8fafc">Google Search Quality</text>
+  <text x="395" y="342" font-size="12.5" font-weight="bold" fill="#f8fafc">Rater Guidelines</text>
+  <g transform="translate(42 371)" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-linejoin="round"><path d="M0 0 H22 V15 H10 L4 21 V15 H0 Z M5 5 H17 M5 10 H14"/></g>
+  <text x="75" y="387" font-size="14" font-weight="bold" fill="#f8fafc">Established SEO social media channels</text>
+  <text x="340" y="420" text-anchor="middle" font-size="10" font-weight="bold" letter-spacing="1.2" fill="#2dd4bf">STAY CURIOUS. KEEP LEARNING. KEEP EVOLVING.</text>
+</svg>
