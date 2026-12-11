@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="764" viewBox="0 0 680 382" font-family="Arial, Helvetica, sans-serif">
+  <title>Professional Ethics &amp; Data Confidentiality</title>
+  <desc>I respect employer confidentiality. Company-owned Google Search Console and GA4 screenshots are not publicly shared without permission.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#142438"/></linearGradient></defs>
+  <rect width="680" height="382" rx="12" fill="url(#bg)"/>
+  <path d="M0 100 H680 M0 200 H680 M0 300 H680 M100 0 V382 M200 0 V382 M300 0 V382 M400 0 V382 M500 0 V382 M600 0 V382" stroke="#94a3b8" stroke-opacity=".045"/>
+  <text x="28" y="30" font-size="10" letter-spacing="2.5" font-weight="bold" fill="#2dd4bf">MY PROFESSIONAL VALUES</text>
+  <text x="28" y="68" font-size="27" font-weight="bold" fill="#f8fafc">Professional Ethics &amp; Confidentiality</text>
+  <text x="28" y="93" font-size="13" fill="#a5b4c7">Experience matters. So does the trust of my employers.</text>
+  <g transform="translate(608 35)" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 0 L38 8 V22 Q38 35 20 43 Q2 35 2 22 V8 Z M11 21 L17 27 L29 14"/></g>
+  <path d="M28 111 H652" stroke="#334155"/>
+  <rect x="28" y="129" width="624" height="77" rx="8" fill="#172333" stroke="#334155"/>
+  <g transform="translate(46 145)" stroke="#2dd4bf" fill="none" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="13" width="28" height="23" rx="4"/><path d="M8 13 V8 A8 8 0 0 1 24 8 V13 M16 23 V28"/></g>
+  <text x="92" y="151" font-size="10" font-weight="bold" letter-spacing="1.2" fill="#2dd4bf">WHY ANALYTICS SCREENSHOTS ARE NOT PUBLIC</text>
+  <text x="92" y="175" font-size="14" font-weight="bold" fill="#f8fafc">Google Search Console &amp; GA4 data belong to my employers.</text>
+  <text x="92" y="192" font-size="11.5" fill="#a5b4c7">I do not publish confidential company data without authorization.</text>
+  <g fill="#172333" stroke="#334155"><rect x="28" y="224" width="200" height="75" rx="8"/><rect x="240" y="224" width="200" height="75" rx="8"/><rect x="452" y="224" width="200" height="75" rx="8"/></g>
+  <g stroke="#2dd4bf" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(42 237)"><path d="M10 0 L20 4 V11 Q20 18 10 23 Q0 18 0 11 V4 Z M5 11 L9 15 L15 8"/></g><g transform="translate(254 237)"><path d="M1 0 H14 L20 6 V22 H1 Z M14 0 V6 H20 M5 14 L9 18 L16 10"/></g><g transform="translate(466 237)"><path d="M0 5 L6 1 L12 4 L18 1 L24 6 L19 14 L13 20 L5 13 Z M6 1 L10 9 L14 7 L19 14"/></g></g>
+  <g fill="#f8fafc" font-size="13.5" font-weight="bold"><text x="42" y="277">Protect Company Data</text><text x="254" y="277">Transparent Reporting</text><text x="466" y="277">Respect Employer Trust</text></g>
+  <g fill="#a5b4c7" font-size="10.5"><text x="42" y="290">Confidentiality comes first.</text><text x="254" y="290">No fabricated claims.</text><text x="466" y="290">Integrity in every role.</text></g>
+  <rect x="28" y="315" width="624" height="50" rx="8" fill="#12352f" stroke="#2dd4bf" stroke-opacity=".65"/>
+  <text x="340" y="336" text-anchor="middle" font-size="15" font-weight="bold" fill="#f8fafc">My experience is mine to share.</text>
+  <text x="340" y="354" text-anchor="middle" font-size="15" font-weight="bold" fill="#2dd4bf">My employer’s confidential data is not.</text>
+</svg>
