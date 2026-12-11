@@ -115,3 +115,17 @@
        width="100%"
        alt="Japanese Keyword Hack - Technical SEO Incident Response">
 </p>
+
+<hr>
+
+<p align="center">
+  <img src="./content-arcade-team-management.svg"
+       width="100%"
+       alt="Content Arcade — Guest Post Team Manager">
+</p>
+
+<p align="center">
+  <img src="./content-arcade-backlink-quality.svg"
+       width="100%"
+       alt="Backlink Quality Control Methodology">
+</p>
