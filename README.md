@@ -12,6 +12,12 @@
   <img src="./next-chapter.svg" width="100%" alt="The Next Chapter of My Professional Journey">
 </p>
 
+<p align="center">
+  <img src="./brands-worked-with.svg"
+       width="100%"
+       alt="Brands I Have Worked With">
+</p>
+
 <hr>
 
 <p align="center">
