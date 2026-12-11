@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="936" viewBox="0 0 680 468" font-family="Arial, Helvetica, sans-serif">
+  <title>My SEO Tools &amp; Technology Stack</title>
+  <desc>SEO research, analytics, website management, hosting, AI research, and team workflow tools.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#142438"/></linearGradient></defs>
+  <rect width="680" height="468" rx="12" fill="url(#bg)"/>
+  <path d="M0 100 H680 M0 200 H680 M0 300 H680 M0 400 H680 M100 0 V468 M200 0 V468 M300 0 V468 M400 0 V468 M500 0 V468 M600 0 V468" stroke="#94a3b8" stroke-opacity=".045"/>
+  <text x="28" y="30" font-size="10" letter-spacing="2.5" font-weight="bold" fill="#2dd4bf">MY PROFESSIONAL TOOLKIT</text>
+  <text x="28" y="69" font-size="29" font-weight="bold" fill="#f8fafc">SEO Tools &amp; Technology Stack</text>
+  <text x="28" y="94" font-size="13" fill="#a5b4c7">The tools and workflows behind my SEO decisions.</text>
+  <path d="M28 111 H652" stroke="#334155"/>
+  <g transform="translate(607 35)" fill="none" stroke="#2dd4bf" stroke-width="1.8" stroke-linejoin="round"><path d="M0 10 H40 V34 H0 Z M12 10 V3 H28 V10 M0 19 H40 M16 17 H24 V22 H16 Z"/></g>
+  <g fill="#172333" stroke="#334155"><rect x="28" y="130" width="304" height="94" rx="8"/><rect x="348" y="130" width="304" height="94" rx="8"/><rect x="28" y="236" width="304" height="94" rx="8"/><rect x="348" y="236" width="304" height="94" rx="8"/><rect x="28" y="342" width="304" height="94" rx="8"/><rect x="348" y="342" width="304" height="94" rx="8"/></g>
+  <g fill="#12352f"><rect x="43" y="144" width="34" height="34" rx="7"/><rect x="363" y="144" width="34" height="34" rx="7"/><rect x="43" y="250" width="34" height="34" rx="7"/><rect x="363" y="250" width="34" height="34" rx="7"/><rect x="43" y="356" width="34" height="34" rx="7"/><rect x="363" y="356" width="34" height="34" rx="7"/></g>
+  <g stroke="#2dd4bf" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(50 151)"><circle cx="8" cy="8" r="7"/><path d="M13 13 L20 20 M4 9 L7 6 L10 8"/></g>
+    <g transform="translate(370 151)"><path d="M1 1 V20 H20 M5 16 V12 M10 16 V8 M15 16 V3 M5 6 L10 3"/></g>
+    <g transform="translate(50 257)"><path d="M6 4 L0 10 L6 16 M14 4 L20 10 L14 16 M12 1 L8 19"/></g>
+    <g transform="translate(370 257)"><rect x="0" y="1" width="20" height="8" rx="2"/><rect x="0" y="12" width="20" height="8" rx="2"/><path d="M4 5 H5 M4 16 H5 M9 5 H16 M9 16 H16"/></g>
+    <g transform="translate(50 363)"><path d="M10 0 L12.5 7.5 L20 10 L12.5 12.5 L10 20 L7.5 12.5 L0 10 L7.5 7.5 Z"/></g>
+    <g transform="translate(370 363)"><rect x="3" y="2" width="16" height="19" rx="2"/><path d="M7 2 V0 H15 V2 M6 8 L8 10 L11 6 M13 9 H16 M6 15 L8 17 L11 13 M13 16 H16"/></g>
+  </g>
+  <g font-size="15" font-weight="bold" fill="#f8fafc">
+    <text x="88" y="165">SEO Research &amp; Analysis</text><text x="408" y="165">Analytics &amp; Monitoring</text>
+    <text x="88" y="271">CMS &amp; Web Technologies</text><text x="408" y="271">Hosting &amp; Infrastructure</text>
+    <text x="88" y="377">AI &amp; Content Research</text><text x="408" y="377">SEO Project Management</text>
+  </g>
+  <g fill="#cbd5e1" font-size="12.5">
+    <text x="44" y="199">Ahrefs · Keyword research tools</text>
+    <text x="364" y="199">Google Search Console · GA4</text>
+    <text x="44" y="305">WordPress · Elementor · HTML · CSS</text>
+    <text x="364" y="305">Hostinger · Shared hosting · VPS</text>
+    <text x="44" y="411">ChatGPT · AI-assisted research</text>
+    <text x="364" y="405">Task delegation · Team coordination</text><text x="364" y="421">Performance monitoring</text>
+  </g>
+  <text x="340" y="455" text-anchor="middle" font-size="10" font-weight="bold" letter-spacing="1.2" fill="#2dd4bf">TOOLS SUPPORT THE STRATEGY. THEY DO NOT REPLACE IT.</text>
+</svg>
