@@ -55,3 +55,15 @@
        width="100%"
        alt="Track a Package — Semantic SEO Strategy and Challenges">
 </p>
+
+<p align="center">
+  <img src="./project-02-content-methodology.svg"
+       width="100%"
+       alt="Semantic SEO Content Methodology">
+</p>
+
+<p align="center">
+  <img src="./project-02-entity-example.svg"
+       width="100%"
+       alt="Semantic SEO in Practice - India Post">
+</p>
