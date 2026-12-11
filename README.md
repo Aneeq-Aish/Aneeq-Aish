@@ -23,3 +23,9 @@
 <p align="center">
   <a href="https://softrixtech.com/">Company Website</a>
 </p>
+
+<p align="center">
+  <img src="./project-01-seo-challenges.svg"
+       width="100%"
+       alt="Image-to-Text SaaS — Initial SEO Challenges">
+</p>
