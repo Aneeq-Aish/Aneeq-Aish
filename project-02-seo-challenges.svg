@@ -1,0 +1,63 @@
+<svg viewBox="0 0 680 495" width="1360" height="990" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+    <rect width="680" height="495" rx="10" fill="#0b1220"/>
+    <text x="28" y="32" font-size="10" letter-spacing="3" font-weight="bold" fill="#2dd4bf">SOFTRIX TECHNOLOGIES / PROJECT 02</text>
+    <text x="28" y="70" font-size="29" font-weight="bold" fill="#f8fafc">Building Topical Authority</text>
+    <text x="28" y="94" font-size="13" fill="#94a3b8">Semantic SEO · Entity-Attribute Based Topical Map</text>
+    <path d="M28 115 H652" stroke="#334155"/>
+    <rect x="190" y="133" width="300" height="48" rx="8" fill="#12352f" stroke="#2dd4bf"/>
+    <text x="340" y="151" font-size="9" letter-spacing="2" text-anchor="middle" fill="#2dd4bf">SOURCE CONTEXT</text>
+    <text x="340" y="170" font-size="16" font-weight="bold" text-anchor="middle" fill="#f8fafc">Package Tracking</text>
+    <path d="M340 181 V201 M100 219 V201 H580 V219 M260 201 V219 M420 201 V219" stroke="#64748b" fill="none" stroke-width="1.5"/>
+    <rect x="28" y="219" width="144" height="49" rx="6" fill="#172b40" stroke="#334155"/>
+      <text x="100" y="237" font-size="9" text-anchor="middle" fill="#94a3b8" letter-spacing="1.5">ENTITY</text>
+      <text x="100" y="255" font-size="14" font-weight="bold" text-anchor="middle" fill="#f8fafc">Courier A</text>
+      <path d="M100 268 V283" stroke="#2dd4bf"/>
+      <rect x="28" y="283" width="144" height="34" rx="5" fill="#12352f" stroke="#2dd4bf" stroke-opacity=".5"/>
+      <text x="100" y="295" font-size="8" text-anchor="middle" letter-spacing="1" fill="#94a3b8">SHARED ATTRIBUTE</text>
+      <text x="100" y="309" font-size="12" font-weight="bold" text-anchor="middle" fill="#2dd4bf">Tracking</text>
+    <rect x="188" y="219" width="144" height="49" rx="6" fill="#172b40" stroke="#334155"/>
+      <text x="260" y="237" font-size="9" text-anchor="middle" fill="#94a3b8" letter-spacing="1.5">ENTITY</text>
+      <text x="260" y="255" font-size="14" font-weight="bold" text-anchor="middle" fill="#f8fafc">Courier B</text>
+      <path d="M260 268 V283" stroke="#2dd4bf"/>
+      <rect x="188" y="283" width="144" height="34" rx="5" fill="#12352f" stroke="#2dd4bf" stroke-opacity=".5"/>
+      <text x="260" y="295" font-size="8" text-anchor="middle" letter-spacing="1" fill="#94a3b8">SHARED ATTRIBUTE</text>
+      <text x="260" y="309" font-size="12" font-weight="bold" text-anchor="middle" fill="#2dd4bf">Tracking</text>
+    <rect x="348" y="219" width="144" height="49" rx="6" fill="#172b40" stroke="#334155"/>
+      <text x="420" y="237" font-size="9" text-anchor="middle" fill="#94a3b8" letter-spacing="1.5">ENTITY</text>
+      <text x="420" y="255" font-size="14" font-weight="bold" text-anchor="middle" fill="#f8fafc">Courier C</text>
+      <path d="M420 268 V283" stroke="#2dd4bf"/>
+      <rect x="348" y="283" width="144" height="34" rx="5" fill="#12352f" stroke="#2dd4bf" stroke-opacity=".5"/>
+      <text x="420" y="295" font-size="8" text-anchor="middle" letter-spacing="1" fill="#94a3b8">SHARED ATTRIBUTE</text>
+      <text x="420" y="309" font-size="12" font-weight="bold" text-anchor="middle" fill="#2dd4bf">Tracking</text>
+    <rect x="508" y="219" width="144" height="49" rx="6" fill="#172b40" stroke="#334155"/>
+      <text x="580" y="237" font-size="9" text-anchor="middle" fill="#94a3b8" letter-spacing="1.5">ENTITY</text>
+      <text x="580" y="255" font-size="14" font-weight="bold" text-anchor="middle" fill="#f8fafc">Courier N</text>
+      <path d="M580 268 V283" stroke="#2dd4bf"/>
+      <rect x="508" y="283" width="144" height="34" rx="5" fill="#12352f" stroke="#2dd4bf" stroke-opacity=".5"/>
+      <text x="580" y="295" font-size="8" text-anchor="middle" letter-spacing="1" fill="#94a3b8">SHARED ATTRIBUTE</text>
+      <text x="580" y="309" font-size="12" font-weight="bold" text-anchor="middle" fill="#2dd4bf">Tracking</text>
+    <text x="340" y="344" font-size="13" font-weight="bold" text-anchor="middle" fill="#f8fafc">Hundreds of Entities. One Core Attribute.</text>
+    <path d="M28 362 H652" stroke="#334155"/>
+    <text x="28" y="385" font-size="11" font-weight="bold" letter-spacing="2" fill="#fb923c">THE REAL SEO CHALLENGE</text>
+    <rect x="28" y="399" width="200" height="76" rx="7" fill="#172333" stroke="#334155"/>
+      <g transform="translate(40 410)" stroke="#fb923c" stroke-width="1.5" fill="none">
+          <rect width="15" height="19" rx="2"/>
+          <path d="M4 5 H11 M4 9 H11 M4 13 H8 M18 4 H22 V22 H5"/>
+        </g>
+      <text x="40" y="447" font-size="13" font-weight="bold" fill="#f8fafc">Content Uniqueness</text>
+      <text x="40" y="463" font-size="10.5" fill="#94a3b8">Avoid repetitive templates</text>
+    <rect x="240" y="399" width="200" height="76" rx="7" fill="#172333" stroke="#334155"/>
+      <g transform="translate(252 410)" stroke="#fb923c" stroke-width="1.5" fill="none">
+          <path d="M11 0 L14 7 L22 8 L16 14 L18 22 L11 18 L4 22 L6 14 L0 8 L8 7 Z"/>
+        </g>
+      <text x="252" y="447" font-size="13" font-weight="bold" fill="#f8fafc">Information Value</text>
+      <text x="252" y="463" font-size="10.5" fill="#94a3b8">Add courier-specific value</text>
+    <rect x="452" y="399" width="200" height="76" rx="7" fill="#172333" stroke="#334155"/>
+      <g transform="translate(464 410)" stroke="#fb923c" stroke-width="1.5" fill="none">
+          <rect y="13" width="5" height="8" rx="1"/>
+          <rect x="8" y="7" width="5" height="14" rx="1"/>
+          <rect x="16" width="5" height="21" rx="1"/>
+        </g>
+      <text x="464" y="447" font-size="13" font-weight="bold" fill="#f8fafc">Scalability</text>
+      <text x="464" y="463" font-size="10.5" fill="#94a3b8">Maintain quality at scale</text>
+</svg>
