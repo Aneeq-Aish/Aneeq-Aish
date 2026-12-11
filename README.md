@@ -135,3 +135,9 @@
        width="100%"
        alt="My Continuous SEO Learning Journey">
 </p>
+
+<p align="center">
+  <img src="./hosting-migration-case-study.svg"
+       width="100%"
+       alt="Manual Hosting Migration - Shared Hosting to VPS">
+</p>
