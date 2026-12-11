@@ -67,3 +67,9 @@
        width="100%"
        alt="Semantic SEO in Practice - India Post">
 </p>
+
+<p align="center">
+  <img src="./semantic-seo-learning.svg"
+       width="100%"
+       alt="My Semantic SEO Learning Journey - 2024">
+</p>
