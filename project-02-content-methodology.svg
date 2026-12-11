@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="900" viewBox="0 0 680 450" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#111c30"/>
+    </linearGradient>
+    <linearGradient id="line1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+  </defs>
+  <rect width="680" height="450" rx="12" fill="url(#bg1)"/>
+  <text x="28" y="30" font-size="10" letter-spacing="3" font-weight="bold" fill="#2dd4bf">SOFTRIX TECHNOLOGIES / PROJECT 02</text>
+  <text x="28" y="68" font-size="28" font-weight="bold" fill="#f8fafc">Semantic SEO Content Methodology</text>
+  <text x="28" y="91" font-size="13" fill="#94a3b8">How I made hundreds of tracking pages unique and useful</text>
+  <path d="M28 110 H652" stroke="#334155"/>
+
+  <text x="28" y="140" font-size="16" font-weight="bold" fill="#f8fafc">The problem with basic templates</text>
+  <rect x="28" y="158" width="624" height="56" rx="8" fill="#172333" stroke="#334155"/>
+  <circle cx="52" cy="186" r="13" fill="#fb923c" fill-opacity=".14" stroke="#fb923c"/>
+  <path d="M46 180 L58 192 M58 180 L46 192" stroke="#fb923c" stroke-width="2" stroke-linecap="round"/>
+  <text x="76" y="182" font-size="14" font-weight="bold" fill="#f8fafc">Do not rely only on tool features and generic descriptions</text>
+  <text x="76" y="200" font-size="11.5" fill="#94a3b8">That approach creates low-value, repetitive content across many tracking pages.</text>
+
+  <text x="28" y="244" font-size="16" font-weight="bold" fill="#f8fafc">My content-building workflow</text>
+
+  <g>
+    <rect x="28" y="266" width="144" height="108" rx="8" fill="#172333" stroke="#334155"/>
+    <circle cx="52" cy="290" r="11" fill="#2dd4bf" fill-opacity=".14" stroke="#2dd4bf"/>
+    <text x="52" y="294" text-anchor="middle" font-size="12" font-weight="bold" fill="#2dd4bf">1</text>
+    <text x="44" y="318" font-size="14" font-weight="bold" fill="#f8fafc">Identify the Entity</text>
+    <text x="44" y="338" font-size="11" fill="#94a3b8">Select the courier or</text>
+    <text x="44" y="353" font-size="11" fill="#94a3b8">brand behind the tool.</text>
+  </g>
+  <g>
+    <rect x="188" y="266" width="144" height="108" rx="8" fill="#172333" stroke="#334155"/>
+    <circle cx="212" cy="290" r="11" fill="#2dd4bf" fill-opacity=".14" stroke="#2dd4bf"/>
+    <text x="212" y="294" text-anchor="middle" font-size="12" font-weight="bold" fill="#2dd4bf">2</text>
+    <text x="204" y="318" font-size="14" font-weight="bold" fill="#f8fafc">Research Context</text>
+    <text x="204" y="338" font-size="11" fill="#94a3b8">Find the real-world</text>
+    <text x="204" y="353" font-size="11" fill="#94a3b8">contexts people discuss.</text>
+  </g>
+  <g>
+    <rect x="348" y="266" width="144" height="108" rx="8" fill="#172333" stroke="#334155"/>
+    <circle cx="372" cy="290" r="11" fill="#2dd4bf" fill-opacity=".14" stroke="#2dd4bf"/>
+    <text x="372" y="294" text-anchor="middle" font-size="12" font-weight="bold" fill="#2dd4bf">3</text>
+    <text x="364" y="318" font-size="14" font-weight="bold" fill="#f8fafc">Use Key Attributes</text>
+    <text x="364" y="338" font-size="11" fill="#94a3b8">Bring unique attributes</text>
+    <text x="364" y="353" font-size="11" fill="#94a3b8">into the tracking content.</text>
+  </g>
+  <g>
+    <rect x="508" y="266" width="144" height="108" rx="8" fill="#172333" stroke="#334155"/>
+    <circle cx="532" cy="290" r="11" fill="#2dd4bf" fill-opacity=".14" stroke="#2dd4bf"/>
+    <text x="532" y="294" text-anchor="middle" font-size="12" font-weight="bold" fill="#2dd4bf">4</text>
+    <text x="524" y="318" font-size="14" font-weight="bold" fill="#f8fafc">Create Useful Copy</text>
+    <text x="524" y="338" font-size="11" fill="#94a3b8">Make each page specific,</text>
+    <text x="524" y="353" font-size="11" fill="#94a3b8">valuable, and non-generic.</text>
+  </g>
+
+  <path d="M172 320 H188 M332 320 H348 M492 320 H508" stroke="url(#line1)" stroke-width="2.5" stroke-dasharray="6 6"/>
+
+  <rect x="28" y="392" width="624" height="32" rx="16" fill="#0f172a" stroke="#334155"/>
+  <text x="340" y="412" text-anchor="middle" font-size="13" font-weight="bold" fill="#2dd4bf">RESULT: UNIQUE CONTENT + CLEARER ENTITY SIGNALS + BETTER INFORMATION VALUE</text>
+</svg>
