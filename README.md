@@ -11,3 +11,15 @@
 <p align="center">
   <img src="./next-chapter.svg" width="100%" alt="The Next Chapter of My Professional Journey">
 </p>
+
+<hr>
+
+<p align="center">
+  <img src="./softrix-technologies.svg"
+       width="100%"
+       alt="Softrix Technologies | SEO Manager | 2025 – Present">
+</p>
+
+<p align="center">
+  <a href="https://softrixtech.com/">Company Website</a>
+</p>
