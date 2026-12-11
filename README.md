@@ -35,3 +35,9 @@
        width="100%"
        alt="Image-to-Text SaaS — SEO Actions Taken">
 </p>
+
+<p align="center">
+  <img src="./project-01-impact-outcomes.svg"
+       width="100%"
+       alt="Image-to-Text SaaS — Impact and Outcomes">
+</p>
