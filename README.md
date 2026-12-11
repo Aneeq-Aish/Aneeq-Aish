@@ -83,3 +83,23 @@
 </p>
 
 <p align="center"><i>Original learning record · January 12, 2021</i></p>
+
+<hr>
+
+<p align="center">
+  <img src="./enzipe-keyword-strategy.svg"
+       width="100%"
+       alt="Enzipe - SEO Specialist - 2022–2024">
+</p>
+
+<p align="center">
+  <img src="./enzipe-content-optimization.svg"
+       width="100%"
+       alt="Content Production and On-Page SEO">
+</p>
+
+<p align="center">
+  <img src="./enzipe-publishing-coordination.svg"
+       width="100%"
+       alt="Publishing and Cross-Team Coordination">
+</p>
