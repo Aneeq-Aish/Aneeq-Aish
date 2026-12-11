@@ -153,3 +153,9 @@
        width="100%"
        alt="My SEO Project Management Roadmap">
 </p>
+
+<p align="center">
+  <img src="./seo-tools-technology-stack.svg"
+       width="100%"
+       alt="My SEO Tools and Technology Stack">
+</p>
