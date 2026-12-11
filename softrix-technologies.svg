@@ -1,0 +1,27 @@
+<svg viewBox="0 0 680 260" width="1360" height="520" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <rect width="680" height="260" rx="10" fill="#0b1220"/>
+  <rect x="24" y="24" width="4" height="83" rx="2" fill="#2dd4bf"/>
+  <text x="42" y="35" fill="#2dd4bf" font-size="10" font-weight="bold" letter-spacing="3">CURRENT COMPANY</text>
+  <text x="42" y="72" fill="#f8fafc" font-size="29" font-weight="bold">Softrix Technologies</text>
+  <text x="42" y="98" fill="#94a3b8" font-size="14">Faisalabad, Pakistan</text>
+  <rect x="505" y="24" width="148" height="28" rx="14" fill="#2dd4bf" fill-opacity=".1" stroke="#2dd4bf" stroke-opacity=".4"/>
+  <circle cx="523" cy="38" r="4" fill="#2dd4bf"/>
+  <text x="536" y="42" font-size="11" fill="#2dd4bf" font-weight="bold">2025 — PRESENT</text>
+  <path d="M28 120 H652" stroke="#334155"/>
+  <rect x="28" y="138" width="290" height="96" rx="8" fill="#172b40" stroke="#334155"/>
+  <g stroke="#2dd4bf" fill="none" stroke-width="2" stroke-linecap="round">
+    <rect x="47" y="159" width="33" height="26" rx="4"/>
+    <path d="M56 159 V153 H71 V159 M47 171 H80 M60 169 V174 H67 V169"/>
+  </g>
+  <text x="98" y="165" fill="#94a3b8" font-size="10" letter-spacing="2">MY ROLE</text>
+  <text x="98" y="190" fill="#f8fafc" font-size="24" font-weight="bold">SEO Manager</text>
+  <rect x="334" y="138" width="318" height="96" rx="8" fill="#172b40" stroke="#334155"/>
+  <g stroke="#2dd4bf" fill="none" stroke-width="1.7" stroke-linejoin="round">
+    <path d="M353 187 V155 H377 V187 M377 166 H388 V187 M349 187 H392"/>
+    <path d="M359 162 H364 M369 162 H374 M359 170 H364 M369 170 H374 M359 178 H364 M369 178 H374"/>
+  </g>
+  <text x="405" y="160" fill="#94a3b8" font-size="10" letter-spacing="2">COMPANY PROFILE</text>
+  <text x="405" y="181" fill="#f8fafc" font-size="17" font-weight="bold">Technology &amp; Software</text>
+  <text x="405" y="201" fill="#94a3b8" font-size="11">Web Development · SEO · AI</text>
+  <text x="405" y="217" fill="#94a3b8" font-size="11">Software &amp; Automation</text>
+</svg>
