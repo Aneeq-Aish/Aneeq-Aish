@@ -161,6 +161,14 @@
 </p>
 
 <p align="center">
+  <img src="./beyond_seo_development_skills.png" width="100%" alt="My Development Skills — HTML, CSS and JavaScript">
+</p>
+
+<p align="center">
+  <img src="./ai_powered_content_gap_analyzer.png" width="100%" alt="AI-Powered Content Gap Analyzer — Built using vibe coding and the OpenAI API">
+</p>
+
+<p align="center">
   <img src="./professional-ethics.svg"
        width="100%"
        alt="Professional Ethics and Data Confidentiality">
