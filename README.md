@@ -41,3 +41,11 @@
        width="100%"
        alt="Image-to-Text SaaS — Impact and Outcomes">
 </p>
+
+<hr>
+
+<p align="center">
+  <img src="./project-02-introduction.svg"
+       width="100%"
+       alt="Track a Package — Multi-Carrier Package Tracking SaaS">
+</p>
