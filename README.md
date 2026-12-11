@@ -73,3 +73,13 @@
        width="100%"
        alt="My Semantic SEO Learning Journey - 2024">
 </p>
+
+<p align="center">
+  <img src="./my_early_seo_learning_journey.png" width="100%" alt="My early SEO learning journey with Sam Oh and Ahrefs, 2021">
+</p>
+
+<p align="center">
+  <img src="./original-seo-learning-2021.png" width="100%" alt="Original YouTube activity screenshot showing my SEO question on January 12, 2021">
+</p>
+
+<p align="center"><i>Original learning record · January 12, 2021</i></p>
