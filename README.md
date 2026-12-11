@@ -29,3 +29,9 @@
        width="100%"
        alt="Image-to-Text SaaS — Initial SEO Challenges">
 </p>
+
+<p align="center">
+  <img src="./project-01-seo-actions.svg"
+       width="100%"
+       alt="Image-to-Text SaaS — SEO Actions Taken">
+</p>
