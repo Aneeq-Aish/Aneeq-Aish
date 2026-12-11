@@ -1,0 +1,51 @@
+<svg viewBox="0 0 680 560" width="1360" height="1120" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <rect width="680" height="560" rx="10" fill="#0b1220"/>
+  <text x="28" y="32" font-size="10" letter-spacing="3" font-weight="bold" fill="#2dd4bf">SOFTRIX TECHNOLOGIES / PROJECT 01</text>
+  <text x="28" y="70" font-size="29" font-weight="bold" fill="#f8fafc">SEO Actions Taken</text>
+  <text x="28" y="94" font-size="13" fill="#94a3b8">Image-to-Text SaaS · Problem Solving Phase</text>
+
+  <path d="M28 115 H652" stroke="#334155"/>
+
+  <text x="28" y="146" font-size="17" font-weight="bold" fill="#f8fafc">How I Responded</text>
+  <text x="652" y="146" font-size="11" text-anchor="end" fill="#22c55e" letter-spacing="1">05 SEO ACTIONS + MONITORING</text>
+
+  <!-- card 1 -->
+  <rect x="28" y="166" width="304" height="112" rx="9" fill="#172333" stroke="#334155"/>
+  <circle cx="54" cy="197" r="13" fill="#22c55e" fill-opacity=".14" stroke="#22c55e"/>
+  <path d="M48 197 l4 4 l8 -8" stroke="#22c55e" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="78" y="194" font-size="16" font-weight="bold" fill="#f8fafc">Clarified Source Context</text>
+  <text x="44" y="222" font-size="11.5" fill="#94a3b8">Refocused the project around its actual</text>
+  <text x="44" y="239" font-size="11.5" fill="#94a3b8">image-to-text SaaS niche.</text>
+
+  <!-- card 2 -->
+  <rect x="348" y="166" width="304" height="112" rx="9" fill="#172333" stroke="#334155"/>
+  <circle cx="374" cy="197" r="13" fill="#22c55e" fill-opacity=".14" stroke="#22c55e"/>
+  <path d="M368 197 l4 4 l8 -8" stroke="#22c55e" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="398" y="194" font-size="16" font-weight="bold" fill="#f8fafc">301 Redirect Strategy</text>
+  <text x="364" y="222" font-size="11.5" fill="#94a3b8">Redirected unrelated tools to closely</text>
+  <text x="364" y="239" font-size="11.5" fill="#94a3b8">relevant URLs to strengthen topical focus.</text>
+
+  <!-- card 3 -->
+  <rect x="28" y="294" width="304" height="112" rx="9" fill="#172333" stroke="#334155"/>
+  <circle cx="54" cy="325" r="13" fill="#22c55e" fill-opacity=".14" stroke="#22c55e"/>
+  <path d="M48 325 l4 4 l8 -8" stroke="#22c55e" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="78" y="322" font-size="16" font-weight="bold" fill="#f8fafc">Added Relevant Tools</text>
+  <text x="44" y="350" font-size="11.5" fill="#94a3b8">Expanded the tool set around the core</text>
+  <text x="44" y="367" font-size="11.5" fill="#94a3b8">source context with better-fit tools.</text>
+
+  <!-- card 4 -->
+  <rect x="348" y="294" width="304" height="112" rx="9" fill="#172333" stroke="#334155"/>
+  <circle cx="374" cy="325" r="13" fill="#22c55e" fill-opacity=".14" stroke="#22c55e"/>
+  <path d="M368 325 l4 4 l8 -8" stroke="#22c55e" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="398" y="322" font-size="16" font-weight="bold" fill="#f8fafc">Internal Linking Improved</text>
+  <text x="364" y="350" font-size="11.5" fill="#94a3b8">Connected old and new tools through</text>
+  <text x="364" y="367" font-size="11.5" fill="#94a3b8">stronger internal linking and signal flow.</text>
+
+  <!-- card 5 -->
+  <rect x="188" y="422" width="304" height="112" rx="9" fill="#172333" stroke="#334155"/>
+  <circle cx="214" cy="453" r="13" fill="#22c55e" fill-opacity=".14" stroke="#22c55e"/>
+  <path d="M208 453 l4 4 l8 -8" stroke="#22c55e" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="238" y="450" font-size="16" font-weight="bold" fill="#f8fafc">Content Updated + Monitoring</text>
+  <text x="204" y="478" font-size="11.5" fill="#94a3b8">Refreshed older content, then allowed time</text>
+  <text x="204" y="495" font-size="11.5" fill="#94a3b8">for re-evaluation and performance monitoring.</text>
+</svg>
