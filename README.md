@@ -129,3 +129,9 @@
        width="100%"
        alt="Backlink Quality Control Methodology">
 </p>
+
+<p align="center">
+  <img src="./continuous-seo-learning.svg"
+       width="100%"
+       alt="My Continuous SEO Learning Journey">
+</p>
