@@ -165,3 +165,13 @@
        width="100%"
        alt="Professional Ethics and Data Confidentiality">
 </p>
+
+<p align="center">
+  <img src="./portfolio-closing.svg"
+       width="100%"
+       alt="Let's Build Something Together — Contact Aneeq Aish Choudhary">
+</p>
+
+<p align="center">
+  <a href="mailto:aneeqaish778@gmail.com">Email</a> · <a href="tel:+923080583450">Phone</a> · <a href="https://www.facebook.com/aneeq.aishchoudhary/">Facebook</a>
+</p>
