@@ -159,3 +159,9 @@
        width="100%"
        alt="My SEO Tools and Technology Stack">
 </p>
+
+<p align="center">
+  <img src="./professional-ethics.svg"
+       width="100%"
+       alt="Professional Ethics and Data Confidentiality">
+</p>
