@@ -103,3 +103,9 @@
        width="100%"
        alt="Publishing and Cross-Team Coordination">
 </p>
+
+<p align="center">
+  <img src="./japanese-keyword-hack-response.svg"
+       width="100%"
+       alt="Japanese Keyword Hack - Technical SEO Incident Response">
+</p>
