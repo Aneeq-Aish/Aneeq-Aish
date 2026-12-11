@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="900" viewBox="0 0 680 450" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#111c30"/>
+    </linearGradient>
+  </defs>
+  <rect width="680" height="450" rx="12" fill="url(#bg2)"/>
+  <text x="28" y="30" font-size="10" letter-spacing="3" font-weight="bold" fill="#2dd4bf">SOFTRIX TECHNOLOGIES / PROJECT 02</text>
+  <text x="28" y="68" font-size="28" font-weight="bold" fill="#f8fafc">Semantic SEO in Practice</text>
+  <text x="28" y="91" font-size="13" fill="#94a3b8">Example: India Post tracking page</text>
+  <path d="M28 110 H652" stroke="#334155"/>
+
+  <text x="28" y="140" font-size="16" font-weight="bold" fill="#f8fafc">How I turned an entity attribute into content value</text>
+
+  <g>
+    <rect x="28" y="164" width="186" height="118" rx="8" fill="#172333" stroke="#334155"/>
+    <text x="44" y="190" font-size="10" letter-spacing="1.4" fill="#94a3b8">ENTITY</text>
+    <text x="44" y="220" font-size="24" font-weight="bold" fill="#f8fafc">India Post</text>
+    <text x="44" y="243" font-size="11.5" fill="#94a3b8">Tracking tool focused on</text>
+    <text x="44" y="259" font-size="11.5" fill="#94a3b8">a specific courier entity.</text>
+  </g>
+
+  <g>
+    <rect x="247" y="164" width="186" height="118" rx="8" fill="#12352f" stroke="#2dd4bf"/>
+    <text x="263" y="190" font-size="10" letter-spacing="1.4" fill="#94a3b8">UNIQUE ATTRIBUTE</text>
+    <text x="263" y="220" font-size="24" font-weight="bold" fill="#2dd4bf">Speed Post</text>
+    <text x="263" y="243" font-size="11.5" fill="#94a3b8">A distinct service strongly</text>
+    <text x="263" y="259" font-size="11.5" fill="#94a3b8">connected to India Post.</text>
+  </g>
+
+  <g>
+    <rect x="466" y="164" width="186" height="118" rx="8" fill="#172333" stroke="#334155"/>
+    <text x="482" y="190" font-size="10" letter-spacing="1.4" fill="#94a3b8">CONTENT OUTPUT</text>
+    <text x="482" y="220" font-size="20" font-weight="bold" fill="#f8fafc">Tracking Content</text>
+    <text x="482" y="243" font-size="11.5" fill="#94a3b8">Content written around the</text>
+    <text x="482" y="259" font-size="11.5" fill="#94a3b8">entity and its real attribute.</text>
+  </g>
+
+  <path d="M214 223 H247" stroke="#64748b" stroke-width="2.5" stroke-dasharray="6 6"/>
+  <path d="M433 223 H466" stroke="#64748b" stroke-width="2.5" stroke-dasharray="6 6"/>
+
+  <text x="28" y="318" font-size="16" font-weight="bold" fill="#f8fafc">Why this improved content quality</text>
+
+  <g>
+    <rect x="28" y="338" width="196" height="78" rx="8" fill="#172333" stroke="#334155"/>
+    <text x="44" y="364" font-size="14" font-weight="bold" fill="#f8fafc">Reduced Generic Content</text>
+    <text x="44" y="384" font-size="11.2" fill="#94a3b8">Less repetition across</text>
+    <text x="44" y="399" font-size="11.2" fill="#94a3b8">multiple tracking tools.</text>
+  </g>
+
+  <g>
+    <rect x="242" y="338" width="196" height="78" rx="8" fill="#172333" stroke="#334155"/>
+    <text x="258" y="364" font-size="14" font-weight="bold" fill="#f8fafc">Added Real Value</text>
+    <text x="258" y="384" font-size="11.2" fill="#94a3b8">Users could understand the</text>
+    <text x="258" y="399" font-size="11.2" fill="#94a3b8">tool in a more useful context.</text>
+  </g>
+
+  <g>
+    <rect x="456" y="338" width="196" height="78" rx="8" fill="#172333" stroke="#334155"/>
+    <text x="472" y="364" font-size="14" font-weight="bold" fill="#f8fafc">Clearer Content Signals</text>
+    <text x="472" y="384" font-size="11.2" fill="#94a3b8">Made the page easier to</text>
+    <text x="472" y="399" font-size="11.2" fill="#94a3b8">understand for search systems.</text>
+  </g>
+</svg>
