@@ -49,3 +49,9 @@
        width="100%"
        alt="Track a Package — Multi-Carrier Package Tracking SaaS">
 </p>
+
+<p align="center">
+  <img src="./project-02-seo-challenges.svg"
+       width="100%"
+       alt="Track a Package — Semantic SEO Strategy and Challenges">
+</p>
