@@ -1,0 +1,60 @@
+<svg viewBox="0 0 680 490" width="1360" height="980" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <rect width="680" height="490" rx="10" fill="#0b1220"/>
+  <text x="28" y="32" font-size="10" letter-spacing="3" font-weight="bold" fill="#2dd4bf">SOFTRIX TECHNOLOGIES / PROJECT 01</text>
+  <text x="28" y="70" font-size="29" font-weight="bold" fill="#f8fafc">Image-to-Text SaaS</text>
+  <text x="28" y="94" font-size="13" fill="#94a3b8">Assigned Project · SEO Management</text>
+  <g transform="translate(554 30)" stroke="#2dd4bf" stroke-width="2" fill="none">
+    <rect width="42" height="42" rx="6"/>
+    <circle cx="12" cy="12" r="4"/>
+    <path d="M5 34 L16 22 L25 29 L31 18 L37 25"/>
+    <path d="M49 21 H64 M59 16 L64 21 L59 26"/>
+    <path d="M71 9 H96 M71 17 H96 M71 25 H96 M71 33 H88"/>
+  </g>
+  <path d="M28 115 H652" stroke="#334155"/>
+  <text x="28" y="146" font-size="17" font-weight="bold" fill="#f8fafc">What I Inherited</text>
+  <text x="652" y="146" font-size="11" text-anchor="end" fill="#fb923c" letter-spacing="1">04 CORE SEO PROBLEMS</text>
+  <rect x="28" y="166" width="304" height="132" rx="9" fill="#172333" stroke="#334155"/>
+  <text x="312" y="191" font-size="11" fill="#64748b" text-anchor="end">01</text>
+  <g stroke="#fb923c" stroke-width="1.7" fill="none">
+    <circle cx="62" cy="198" r="7"/>
+    <path d="M62 191 l0 -12 M55 198 l-13 0 M69 198 l13 0 M62 205 l0 12" stroke-dasharray="3 2"/>
+    <circle cx="62" cy="177" r="3"/>
+    <circle cx="40" cy="198" r="3"/>
+    <circle cx="84" cy="198" r="3"/>
+    <circle cx="62" cy="219" r="3"/>
+  </g>
+  <text x="44" y="248" font-size="16" font-weight="bold" fill="#f8fafc">Diluted Topical Focus</text>
+  <text x="44" y="271" font-size="11.5" fill="#94a3b8">Irrelevant tools outside the core niche.</text>
+  <rect x="348" y="166" width="304" height="132" rx="9" fill="#172333" stroke="#334155"/>
+  <text x="632" y="191" font-size="11" fill="#64748b" text-anchor="end">02</text>
+  <g stroke="#fb923c" stroke-width="1.7" fill="none">
+    <rect x="372" y="178" width="22" height="14" rx="2"/>
+    <path d="M383 192 v10 h-19 v8 M383 202 h19 v8" stroke-dasharray="4 3"/>
+    <rect x="355" y="210" width="18" height="11" rx="2"/>
+    <rect x="393" y="210" width="18" height="11" rx="2"/>
+  </g>
+  <text x="364" y="248" font-size="16" font-weight="bold" fill="#f8fafc">Unclear URL Architecture</text>
+  <text x="364" y="271" font-size="11.5" fill="#94a3b8">No consistent URL hierarchy.</text>
+  <rect x="28" y="310" width="304" height="132" rx="9" fill="#172333" stroke="#334155"/>
+  <text x="312" y="335" font-size="11" fill="#64748b" text-anchor="end">03</text>
+  <g stroke="#fb923c" stroke-width="2" fill="none" stroke-linecap="round">
+    <rect x="39" y="329" width="29" height="14" rx="7" transform="rotate(-35 53 336)"/>
+    <rect x="61" y="346" width="29" height="14" rx="7" transform="rotate(-35 75 353)"/>
+    <path d="M56 349 l-8 7 M70 331 l8 -7"/>
+  </g>
+  <text x="44" y="392" font-size="16" font-weight="bold" fill="#f8fafc">Unstructured Internal Linking</text>
+  <text x="44" y="415" font-size="11.5" fill="#94a3b8">No defined internal linking framework.</text>
+  <rect x="348" y="310" width="304" height="132" rx="9" fill="#172333" stroke="#334155"/>
+  <text x="632" y="335" font-size="11" fill="#64748b" text-anchor="end">04</text>
+  <g stroke="#fb923c" stroke-width="1.7" fill="none">
+    <rect x="361" y="319" width="32" height="44" rx="3"/>
+    <path d="M368 330 h18 M368 337 h18 M368 344 h10"/>
+    <circle cx="395" cy="355" r="12" fill="#172333"/>
+    <path d="M395 347 v8 l5 3"/>
+  </g>
+  <text x="364" y="392" font-size="16" font-weight="bold" fill="#f8fafc">Outdated Content</text>
+  <text x="364" y="415" font-size="11.5" fill="#94a3b8">Existing content required updating.</text>
+  <path d="M28 461 H652" stroke="#334155"/>
+  <circle cx="34" cy="475" r="3" fill="#fb923c"/>
+  <text x="46" y="479" font-size="10" letter-spacing="1.5" fill="#fb923c">INITIAL SEO ASSESSMENT</text>
+</svg>
