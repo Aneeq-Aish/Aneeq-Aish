@@ -7,3 +7,7 @@
 </p>
 
 ---
+
+<p align="center">
+  <img src="./next-chapter.svg" width="100%" alt="The Next Chapter of My Professional Journey">
+</p>
